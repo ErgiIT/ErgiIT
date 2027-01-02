@@ -4,7 +4,7 @@ Full stack developer in Tirana, Albania. I build Laravel and Node.js backends, R
 
 **AI phone agent in Albanian.** I built and run it: LiveKit, Soniox, Gemini Live, and Claude Haiku as the fallback. It made 9,794 outbound calls, with a 1.3 s median reply. [Read the case study](https://ergiit.github.io/case-study/)
 
-**Lead developer on a marine SaaS platform (2023–2026).** I was the only backend developer, for about 7,800 users: Laravel, offline sync for the mobile app, Stripe and Zoho, and an MCP server so customers can use their data in Claude.
+**Lead developer on a marine SaaS platform (2023–2026).** I was the lead backend developer, for about 7,800 users: Laravel, offline sync for the mobile app, Stripe and Zoho, and an MCP server so customers can use their data in Claude.
 
 ## Code worth reading
 
